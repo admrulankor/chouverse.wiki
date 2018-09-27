@@ -8,7 +8,7 @@
 
 We accept only [Markdown](http://daringfireball.net/markdown/syntax) pages, files ending with .md.
 
-Also check the [available categories](Categories-available).
+Also check the [available categories](http://github.com/aa1874/chouverse/wiki/Categories-available).
 
 ### On a desktop
 
