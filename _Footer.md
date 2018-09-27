@@ -1,1 +1,1 @@
-Content licensed under CC BY unless otherwise noted.
+Content in this wiki is licensed under CC BY unless otherwise noted. (The rest of the Chouverse is licensed under WTFPL.)
