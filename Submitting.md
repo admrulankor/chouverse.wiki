@@ -1,5 +1,3 @@
-Submitting Your Work   
-
     ---
     title: Submitting Your Work
     note: >-
