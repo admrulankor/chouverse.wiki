@@ -8,6 +8,8 @@
 
 We accept only [Markdown](http://daringfireball.net/markdown/syntax) pages, files ending with .md.
 
+Also check the [available categories](Categories available).
+
 ### On a desktop
 
 The easiest way to contribute to this shared universe is:
